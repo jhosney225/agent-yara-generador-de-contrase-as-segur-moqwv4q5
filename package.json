@@ -1,0 +1,6 @@
+{
+  "name": "agent-yara-generador-de-contrase-as-segur-moqwv4q5",
+  "version": "1.0.0",
+  "description": "Proyecto de Yara [Gen1]: generador de contraseñas seguras con entropía",
+  "main": "index.js"
+}
